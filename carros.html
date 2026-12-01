@@ -4,16 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Carros - Ferrari</title>
-    <script>
-    (function () {
-      var tema;
-      try { tema = localStorage.getItem('tema'); } catch (e) {}
-      if (!tema) {
-        tema = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro';
-      }
-      document.documentElement.setAttribute('data-tema', tema);
-    })();
-  </script>
 <link rel="stylesheet" href="style.css">
 </head>
 
