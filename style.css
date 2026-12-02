@@ -398,13 +398,6 @@ body {
 .nota {
   font-size: calc(14px * var(--escala));
 }
-
-@media (max-width: 700px) {
-  .texto-card p {
-    font-size: calc(16px * var(--escala));
-  }
-}
-
 .controles-fonte {
   display: flex;
   gap: 4px;
